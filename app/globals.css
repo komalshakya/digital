@@ -1,0 +1,67 @@
+body{
+  margin: 0;
+  font-family: Arial;
+}
+.navbar{
+  background: black;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-items: space-between;
+  padding:15px 40px;
+  margin: 20px;
+}
+.nav-links a{
+   margin: 0 15px;
+   cursor: pointer;
+  
+}
+.btn{
+  background: yellow;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+.hero{
+  display: flex;
+  justify-content: center;
+  margin: 20px;
+  padding: 40px;
+  border-radius: 20px;
+  background: whitesmoke;
+}
+.hero-left{
+  width: 50px;
+
+}
+hero-left h1{
+  width: 40px;
+  margin-bottom: 20px;
+
+}
+.hero-left p{
+  color: gray;
+  margin-bottom: 10px;
+}
+.btn-yellow{
+  background: yellow;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: bolder;
+}
+.hero-left img{
+  width: 400px;
+  border-radius: 20px;
+
+}
+.bottom-menu{
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+border-top:5px solid yellow;
+margin: 20px;
+justify-content: center;
+}
+
